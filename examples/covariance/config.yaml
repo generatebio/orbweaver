@@ -1,0 +1,6 @@
+# Paths relative to this file. Output must not already exist.
+workdir: prepared
+# Uncomment to keep only probes within 3 A of the fitted model:
+# model: fitted.cif
+# Alternatively set probes: path/to/probes.npz to reuse saved positions.
+output: measured
