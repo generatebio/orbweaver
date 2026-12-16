@@ -169,6 +169,8 @@ information is limited.
 
 ## License
 
+Copyright © 2026 Generate Biomedicines, Inc. ("Generate").
+
 Orbweaver is licensed under [CC BY-NC 4.0](LICENSE).
 
 ### Can I use Orbweaver without a separate license from Generate?
